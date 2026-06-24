@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fiama - Floral Shop</title>
+    <script type="module" src="./js/main.js"></script>
+  </head>
+  <body>
+    <header class="fiama-header">
+      <!-- Top Header -->
+      <div class="header-top">
+        <div class="container">
+          <div class="row align-items-center">
+            <!-- Logo -->
+            <div class="col-lg-3 col-md-4">
+              <a href="#" class="logo">
+                <img src="./assets/image/fiama.png" alt="Fiama" />
+              </a>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-2 d-none d-lg-block">
+              <div class="header-contact">
+                <div class="icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+
+                <div class="content">
+                  <span>PHONE</span>
+                  <a href="tel:+0123456789"> +0123-456-789 </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Search -->
+            <div class="col-lg-5 col-md-5">
+              <form class="header-search">
+                <input type="text" placeholder="Search here..." />
+
+                <button type="submit">
+                  <i class="bi bi-search"></i>
+                </button>
+              </form>
+            </div>
+
+            <!-- Cart -->
+            <div class="col-lg-2 col-md-3">
+              <div class="header-cart">
+                <a href="./Cart.html" class="cart-icon">
+                  <i class="bi bi-bag"></i>
+                  <span>2</span>
+                </a>
+
+                
+
+                <div class="cart-info">
+                  <small>Your Cart</small>
+                  <strong>$89.25</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="header-menu">
+        <div class="container">
+          <nav class="navbar navbar-expand-lg p-0">
+            <button
+              class="navbar-toggler ms-auto"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#mainMenu"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div
+              class="collapse navbar-collapse justify-content-center"
+              id="mainMenu"
+            >
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link active" href="#"> Home </a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#"> Pages </a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="./shop.html"> Shop</a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#"> Portfolio </a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#"> News </a>
+                </li>
+
+                <li class="nav-item">
+                  <a class="nav-link" href="#"> Contact </a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero-slider">
+        <div class="slider-wrapper">
+          <!-- Slide 1 -->
+          <div class="slide active"
+          style="background-image: url('./assets/image/slider-1.png'); background-size: cover; background-repeat: no-repeat; background-position: center;">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-lg-5">
+                  <div class="hero-content">
+                    <h1>Fresh Flower</h1>
+
+                    <h3>Natural & Beautiful Flower Here</h3>
+
+                    <span class="divider"></span>
+
+                    <p>
+                      Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+                      sed do eiusmod tempor.
+                    </p>
+
+                    <a href="#" class="btn-shop"> Shop Now </a>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="slide"
+          style="background-image: url('./assets/image/slider-2.png'); background-size: cover; background-repeat: no-repeat; background-position: center;">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-lg-5">
+                  <div class="hero-content">
+                    <h1>Spring Tulips</h1>
+
+                    <h3>Best Collection For Your Garden</h3>
+
+                    <span class="divider"></span>
+
+                    <p>
+                      Fresh flowers delivered directly to your doorstep every
+                      day.
+                    </p>
+
+                    <a href="#" class="btn-shop"> Shop Now </a>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                 
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slide"
+          style="background-image: url('./assets/image/slider-1.png'); background-size: cover; background-repeat: no-repeat; background-position: center;">
+            <div class="container">
+              <div class="row align-items-center">
+                <div class="col-lg-5">
+                  <div class="hero-content">
+                    <h1>Flower Shop</h1>
+
+                    <h3>Premium Bouquet Collection</h3>
+
+                    <span class="divider"></span>
+
+                    <p>
+                      Discover beautiful flowers for every occasion and
+                      celebration.
+                    </p>
+
+                    <a href="#" class="btn-shop"> Shop Now </a>
+                  </div>
+                </div>
+
+                <div class="col-lg-7">
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <button class="slider-prev">&#10094;</button>
+
+          <button class="slider-next">&#10095;</button>
+
+          <!-- Dots -->
+          <div class="slider-dots"></div>
+        </div>
+      </section>
+
+      <!-- Feature Strip -->
+      <section class="feature-strip">
+        <div class="container">
+          <div class="row g-0">
+            <div class="col-lg-3 col-md-6">
+              <div class="feature-box">
+                <i class="bi bi-truck"></i>
+                <div>
+                  <h6>Free shipping</h6>
+                  <span>On all orders over $49.00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="feature-box">
+                <i class="bi bi-cash-coin"></i>
+                <div>
+                  <h6>15 days returns</h6>
+                  <span>Moneyback guarantee</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="feature-box">
+                <i class="bi bi-wallet2"></i>
+                <div>
+                  <h6>Secure checkout</h6>
+                  <span>Protected by Paypal</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="feature-box">
+                <i class="bi bi-gift"></i>
+                <div>
+                  <h6>Offer & gift here</h6>
+                  <span>On all orders over</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="offer-banner">
+              <img src="./assets/image/banner-1.jpg" alt="" />
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="offer-banner">
+              <img src="./assets/image/banner-2.jpg" alt="" />
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="offer-banner">
+              <img src="./assets/image/banner-3.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section py-5">
+        <div class="container">
+          <!-- Section Title -->
+          <div class="row">
+            <div class="col-12 text-center mb-5">
+              <h2 class="section-title">New Arrival Items</h2>
+            </div>
+          </div>
+
+
+
+
+          <section class="product-section py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Product 1 -->
+      <div class="col-lg-3 col-md-6 col-6">
+        <div class="product-card text-center">
+
+          <div class="product-image position-relative bg-light">
+            <span class="badge bg-success position-absolute top-0 start-0 m-3">
+              10%
+            </span>
+
+            <a href="./Product_Details.html" class="stretched-link"></a>
+
+            <img src="./assets/image/red-rose.png"
+              class="img-fluid"
+              alt="Pink Flower Tree">
+          </div>
+          <div class="product-info pt-3">
+            <h6 class="text-uppercase small mb-1">
+              Pink Flower Tree
+            </h6>
+
+            <div class="price">
+              <span class="fw-bold">$18.00</span>
+              <del class="text-muted small">$20.00</del>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+           
+
+            <!-- Product 2 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+              <div class="product-card">
+                <div class="product-image">
+                  <span class="product-badge hot">Hot</span>
+
+                  <img src="./assets/image/rose-2.png" alt="Premium Joyful" />
+
+                  <div class="product-actions">
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-arrow-repeat"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="product-info">
+                  <h5>Premium Joyful</h5>
+
+                  <div class="price">
+                    <span class="current-price">$18.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+              <div class="product-card">
+                <div class="product-image">
+                  <span class="product-badge">12%</span>
+
+                  <img
+                    src="./assets/image/flower-Bouquet.png"
+                    alt="The White Rose"
+                  />
+
+                  <div class="product-actions">
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-arrow-repeat"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="product-info">
+                  <h5>The White Rose</h5>
+
+                  <div class="price">
+                    <span class="current-price">$16.00</span>
+                    <span class="old-price">$19.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- product 4 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+              <div class="product-card">
+                <div class="product-image">
+                  <span class="product-badge">12%</span>
+
+                  <img
+                    src="./assets/image/rose-flower.png"
+                    alt="The White Rose"
+                  />
+
+                  <div class="product-actions">
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-arrow-repeat"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="product-info">
+                  <h5>The White Rose</h5>
+
+                  <div class="price">
+                    <span class="current-price">$16.00</span>
+                    <span class="old-price">$19.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+              <div class="product-card">
+                <div class="product-image">
+                  <span class="product-badge hot">Hot</span>
+
+                  <img
+                    src="./assets/image/flower-bouquet-5.png"
+                    alt="Heart's Desire"
+                  />
+
+                  <div class="product-actions">
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-arrow-repeat"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="product-info">
+                  <h5>Heart's Desire</h5>
+
+                  <div class="price">
+                    <span class="current-price">$15.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+              <div class="product-card">
+                <div class="product-image">
+                  <span class="product-badge">15%</span>
+
+                  <img
+                    src="./assets/image/bouquet-6.png"
+                    alt="Assorted Roses"
+                  />
+
+                  <div class="product-actions">
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-arrow-repeat"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="product-info">
+                  <h5>Assorted Roses</h5>
+
+                  <div class="price">
+                    <span class="current-price">$17.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+              <div class="product-card">
+                <div class="product-image">
+                  <span class="product-badge hot">Hot</span>
+
+                  <img
+                    src="./assets/image/bouqiet-7.png"
+                    alt="Roses Surprise"
+                  />
+
+                  <div class="product-actions">
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-arrow-repeat"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="product-info">
+                  <h5>Roses Surprise</h5>
+
+                  <div class="price">
+                    <span class="current-price">$12.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+              <div class="product-card">
+                <div class="product-image">
+                  <span class="product-badge">12%</span>
+
+                  <img
+                    src="./assets/image/bouquet-8.png"
+                    alt="Tropical Peace Lily"
+                  />
+
+                  <div class="product-actions">
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-search"></i>
+                    </a>
+
+                    <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                    <a href="#" class="action-btn">
+                      <i class="bi bi-arrow-repeat"></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="product-info">
+                  <h5>Tropical Peace Lily</h5>
+
+                  <div class="price">
+                    <span class="current-price">$14.00</span>
+                    <span class="old-price">$25.00</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Tulip -->
+
+    <section class="container">
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="offer-banner">
+            <img src="./assets/image/tulip-natural-flower.jpg" alt="" />
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="offer-banner">
+            <img src="./assets/image/bellflower-natural-flower.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- top prodacts -->
+
+    <section class="product-section py-5">
+      <div class="container">
+        <!-- Section Title -->
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">top products</h2>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Product 1 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="product-card">
+              <div class="product-image">
+                <span class="product-badge">10%</span>
+
+                <img src="./assets/image/red-rose.png" alt="Pink Flower Tree" />
+
+                <div class="product-actions">
+                  <a href="#" class="action-btn">
+                    <i class="bi bi-search"></i>
+                  </a>
+
+                  <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                  <a href="#" class="action-btn">
+                    <i class="bi bi-arrow-repeat"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h5>Pink Flower Tree</h5>
+
+                <div class="price">
+                  <span class="current-price">$18.00</span>
+                  <span class="old-price">$21.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 2 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="product-card">
+              <div class="product-image">
+                <span class="product-badge hot">Hot</span>
+
+                <img src="./assets/image/rose-2.png" alt="Premium Joyful" />
+
+                <div class="product-actions">
+                  <a href="#" class="action-btn">
+                    <i class="bi bi-search"></i>
+                  </a>
+
+                  <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                  <a href="#" class="action-btn">
+                    <i class="bi bi-arrow-repeat"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h5>Premium Joyful</h5>
+
+                <div class="price">
+                  <span class="current-price">$18.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="product-card">
+              <div class="product-image">
+                <span class="product-badge">12%</span>
+
+                <img
+                  src="./assets/image/flower-Bouquet.png"
+                  alt="The White Rose"
+                />
+
+                <div class="product-actions">
+                  <a href="#" class="action-btn">
+                    <i class="bi bi-search"></i>
+                  </a>
+
+                  <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                  <a href="#" class="action-btn">
+                    <i class="bi bi-arrow-repeat"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h5>The White Rose</h5>
+
+                <div class="price">
+                  <span class="current-price">$16.00</span>
+                  <span class="old-price">$19.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="col-lg-3 col-md-4 col-sm-6 col-6">
+            <div class="product-card">
+              <div class="product-image">
+                <span class="product-badge hot">Hot</span>
+
+                <img
+                  src="./assets/image/rose-flower.png"
+                  alt="Red Rose Bouquet"
+                />
+
+                <div class="product-actions">
+                  <a href="#" class="action-btn">
+                    <i class="bi bi-search"></i>
+                  </a>
+
+                  <a href="#" class="add-cart-btn"> Add To Cart </a>
+
+                  <a href="#" class="action-btn">
+                    <i class="bi bi-arrow-repeat"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="product-info">
+                <h5>Red Rose Bouquet</h5>
+
+                <div class="price">
+                  <span class="current-price">$20.00</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="row g-4 my-5">
+        <div class="col-lg-12">
+          <div class="offer-banner">
+            <img src="./assets/image/best offer-flower.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-section py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="blog-card">
+              <img src="./assets/image/bouquet-1.jpg" alt="Flower" />
+
+              <div class="blog-meta">
+                <span>Nov 18, 2020</span>
+                <span><i class="bi bi-chat-left-text"></i> 2</span>
+              </div>
+
+              <h3>Lorem ipsum dolor sit amet con adipisicing elit sed</h3>
+
+              <span class="blog-line"></span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="blog-card">
+              <img src="./assets/image/bouquet-2.jpg" alt="Flower" />
+
+              <div class="blog-meta">
+                <span>Nov 18, 2020</span>
+                <span><i class="bi bi-chat-left-text"></i> 2</span>
+              </div>
+
+              <h3>Lorem ipsum dolor sit amet con adipisicing elit sed</h3>
+
+              <span class="blog-line"></span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="blog-card">
+              <img src="./assets/image/bouquet-3.jpg" alt="Flower" />
+
+              <div class="blog-meta">
+                <span>Nov 18, 2020</span>
+                <span><i class="bi bi-chat-left-text"></i> 2</span>
+              </div>
+
+              <h3>Lorem ipsum dolor sit amet con adipisicing elit sed</h3>
+
+              <span class="blog-line"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand-section">
+      <div class="container">
+        <div class="row align-items-center text-center">
+          <div class="col-2">
+            <div class="brand-item">
+              <img src="./assets/image/florist-1.png" alt="Brand" />
+            </div>
+          </div>
+
+          <div class="col-2">
+            <div class="brand-item">
+              <img src="./assets/image/nature-2.png" alt="Brand" />
+            </div>
+          </div>
+
+          <div class="col-2">
+            <div class="brand-item">
+              <img src="./assets/image/anna-john-3.png" alt="Brand" />
+            </div>
+          </div>
+
+          <div class="col-2">
+            <div class="brand-item">
+              <img src="./assets/image/anna-&-john-4.png" alt="Brand" />
+            </div>
+          </div>
+
+          <div class="col-2">
+            <div class="brand-item">
+              <img src="./assets/image/claire-&-smtth-5.png" alt="Brand" />
+            </div>
+          </div>
+
+          <div class="col-2">
+            <div class="brand-item">
+              <img src="./assets/image/florist-2.png" alt="Brand" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+
+    <footer class="fiama-footer pt-4">
+      <div class="container">
+        <div class="row footer-top">
+          <div class="col-lg-2 col-md-6">
+            <div class="footer-widget">
+              <h5>MY ACCOUNT</h5>
+
+              <ul>
+                <li><a href="./my-account.html">My account</a></li>
+                <li><a href="./Checkout.html">Checkout</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="./Cart.html">Shopping Cart</a></li>
+                <li><a href="./Wishlist.html">Wishlist</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <div class="footer-widget">
+              <h5>QUICK LINKS</h5>
+
+              <ul>
+                <li><a href="#">Store Location</a></li>
+                <li><a href="#">Orders Tracking</a></li>
+                <li><a href="#">Size Guide</a></li>
+                <li><a href="./my-account.html">My account</a></li>
+                <li><a href="#">FAQs</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <div class="footer-widget">
+              <h5>INFORMATION</h5>
+
+              <ul>
+                <li><a href="#">Privacy Page</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Delivery Information</a></li>
+                <li><a href="#">Term & Conditions</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <div class="footer-widget">
+              <h5>CUSTOMER SERVICE</h5>
+
+              <ul>
+                <li><a href="#">Shipping Policy</a></li>
+                <li><a href="#">Help & Contact Us</a></li>
+                <li><a href="#">Returns & Refunds</a></li>
+                <li><a href="#">Online Stores</a></li>
+                <li><a href="#">Terms and Conditions</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="footer-widget">
+              <h5>ABOUT OUR SHOP</h5>
+
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod incididunt ut labore et dolore
+              </p>
+
+              <ul class="footer-contact">
+                <li>
+                  <i class="bi bi-geo-alt"></i>
+                  Brooklyn, New York, United States
+                </li>
+
+                <li>
+                  <i class="bi bi-telephone"></i>
+                  +0123-456789
+                </li>
+
+                <li>
+                  <i class="bi bi-envelope"></i>
+                  example@example.com
+                </li>
+              </ul>
+
+              <div class="payment-icons">
+                <i class="bi bi-credit-card"></i>
+                <i class="bi bi-credit-card-2-front"></i>
+                <i class="bi bi-credit-card"></i>
+                <i class="bi bi-credit-card"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="copyright">© 2026 - JUST FOR YOU</div>
+
+          <div class="social-links">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script type="module" src="./js/slider.js"></script>
+    </body>
+    </html>
+
+
+
+
+
+
+
+
